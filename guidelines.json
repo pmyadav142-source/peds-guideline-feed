@@ -1,51 +1,43 @@
 {
  "meta": {
-  "version": 12,
-  "lastChecked": "2026-12-06",
-  "note": "Added WHO's first guideline on type 1 diabetes in children (Nov 2026), backfilled NICE fever in under 5s, NICE NG240 meningitis and MHRA paracetamol overdose cards, and added full-text links to 40 cards"
+  "lastChecked": "2026-12-14",
+  "note": "Updated constipation (ESPGHAN/NASPGHAN 2026), Anemia Mukt Bharat Abhiyaan 2026 and diarrhoea (WHO 2024, zinc 5 mg) cards, added WHO 2024 pneumonia, AAP head lice and SHARE IgA vasculitis cards, and added 2 full-text links.",
+  "version": "2026.12.14"
  },
  "cards": [
   {
    "id": "emr-anaph",
    "cat": "emr",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "unchanged",
-   "since": 2011,
-   "title": "Anaphylaxis",
-   "org": "WAO / EAACI",
-   "year": 2020,
-   "guideline": "World Allergy Organization guidance 2020 (consistent since 2011)",
-   "impact": "Stable",
-   "summary": "IM adrenaline in the thigh is the first and most important treatment.",
-   "old": "Unchanged in essentials since 2011.",
-   "now": "Adrenaline 1 mg/mL (1:1000) 0.01 mg/kg IM, anterolateral thigh, max 0.5 mg (0.3 mg for a child). Repeat every 5–15 min if needed.",
-   "points": [
-    "Lie flat with legs raised; don't stand the child up.",
-    "Antihistamines and steroids are not first line and don't treat shock.",
-    "Observe for biphasic reaction; prescribe an adrenaline auto-injector plan."
-   ],
-   "tip": "Draw up 0.01 mL/kg of 1:1000 adrenaline in a 1 mL syringe.",
+   "fulltext": {
+    "t": "World Allergy Organ J 2020 – full text (PMC)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7607509/"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "mg",
-    "max": 0.55,
     "items": [
      {
       "label": "Child max",
-      "val": 0.3,
+      "text": "0.3 mg",
       "tone": "same",
-      "text": "0.3 mg"
+      "val": 0.3
      },
      {
       "label": "Adolescent/adult max",
-      "val": 0.5,
+      "text": "0.5 mg",
       "tone": "same",
-      "text": "0.5 mg"
+      "val": 0.5
      }
-    ]
+    ],
+    "max": 0.55,
+    "type": "bars",
+    "unit": "mg"
    },
+   "guideline": "World Allergy Organization guidance 2020 (consistent since 2011)",
+   "impact": "Stable",
    "links": [],
+   "now": "Adrenaline 1 mg/mL (1:1000) 0.01 mg/kg IM, anterolateral thigh, max 0.5 mg (0.3 mg for a child). Repeat every 5–15 min if needed.",
+   "old": "Unchanged in essentials since 2011.",
+   "org": "WAO / EAACI",
    "overview": {
     "about": "World Allergy Organization 2020 anaphylaxis guidance (consistent with earlier WAO and EAACI guidance).",
     "recs": [
@@ -56,7 +48,19 @@
      "Observe for at least 4–6 h (longer if severe) for biphasic reactions.",
      "Discharge with an adrenaline auto-injector, an action plan and allergy referral."
     ]
-   }
+   },
+   "points": [
+    "Lie flat with legs raised; don't stand the child up.",
+    "Antihistamines and steroids are not first line and don't treat shock.",
+    "Observe for biphasic reaction; prescribe an adrenaline auto-injector plan."
+   ],
+   "rev": 2,
+   "since": 2011,
+   "summary": "IM adrenaline in the thigh is the first and most important treatment.",
+   "tip": "Draw up 0.01 mL/kg of 1:1000 adrenaline in a 1 mL syringe.",
+   "title": "Anaphylaxis",
+   "updated": "2026-12-14",
+   "year": 2020
   },
   {
    "id": "emr-asthma",
@@ -122,43 +126,36 @@
   {
    "id": "emr-bls",
    "cat": "emr",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "title": "Pediatric BLS: infant CPR & choking",
-   "org": "AHA/AAP",
-   "year": 2025,
-   "guideline": "Pediatric BLS 2025",
-   "impact": "Major",
-   "summary": "The two-finger technique is gone, and back blows now come first for choking.",
-   "old": "Two-finger compressions for a lone rescuer. Child choking: abdominal thrusts only.",
-   "now": "Infant compressions: 2-thumb encircling, or the heel of one hand. Choking child: alternate 5 back blows and 5 abdominal thrusts. Choking infant: 5 back blows and 5 chest thrusts, never abdominal thrusts.",
-   "points": [
-    "Keep compression pauses under 10 s.",
-    "A single chain of survival now covers adults and children.",
-    "Attach an AED as soon as one is available."
-   ],
-   "tip": "Re-train nursing staff, who mostly learned the 2-finger method.",
+   "change": "changed",
+   "fulltext": {
+    "t": "AHA/AAP 2025 Part 6: Pediatric BLS – full text",
+    "u": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"
+   },
    "graphic": {
-    "type": "chips",
-    "oldLabel": "Removed",
+    "new": [
+     "2-thumb encircling",
+     "Heel of 1 hand",
+     "Back blows ⇄ thrusts"
+    ],
     "newLabel": "Use now",
     "old": [
      "2-finger compressions",
      "Abdominal thrusts only (child)"
     ],
-    "new": [
-     "2-thumb encircling",
-     "Heel of 1 hand",
-     "Back blows ⇄ thrusts"
-    ]
+    "oldLabel": "Removed",
+    "type": "chips"
    },
+   "guideline": "Pediatric BLS 2025",
+   "impact": "Major",
    "links": [
     {
      "t": "Contemporary Pediatrics – 2025 update",
      "u": "https://www.contemporarypediatrics.com/view/aap-aha-update-pediatric-cardiopulmonary-resuscitation-emergency-cardiovascular-care-guidelines"
     }
    ],
-   "change": "changed",
+   "now": "Infant compressions: 2-thumb encircling, or the heel of one hand. Choking child: alternate 5 back blows and 5 abdominal thrusts. Choking infant: 5 back blows and 5 chest thrusts, never abdominal thrusts.",
+   "old": "Two-finger compressions for a lone rescuer. Child choking: abdominal thrusts only.",
+   "org": "AHA/AAP",
    "overview": {
     "about": "AHA/AAP 2025 pediatric basic life support for infants and children.",
     "recs": [
@@ -169,7 +166,18 @@
      "Choking: child 5 back blows ⇄ 5 abdominal thrusts; infant 5 back blows ⇄ 5 chest thrusts.",
      "Use an AED as soon as possible (pediatric attenuator if available); keep pauses <10 s."
     ]
-   }
+   },
+   "points": [
+    "Keep compression pauses under 10 s.",
+    "A single chain of survival now covers adults and children.",
+    "Attach an AED as soon as one is available."
+   ],
+   "rev": 2,
+   "summary": "The two-finger technique is gone, and back blows now come first for choking.",
+   "tip": "Re-train nursing staff, who mostly learned the 2-finger method.",
+   "title": "Pediatric BLS: infant CPR & choking",
+   "updated": "2026-12-07",
+   "year": 2025
   },
   {
    "id": "emr-brue",
@@ -807,6 +815,77 @@
    }
   },
   {
+   "id": "emr-igav",
+   "cat": "emr",
+   "change": "unchanged",
+   "fulltext": {
+    "t": "Rheumatology 2019 – publisher page",
+    "u": "https://doi.org/10.1093/rheumatology/kez041"
+   },
+   "graphic": {
+    "max": 300,
+    "min": 0,
+    "rows": [
+     {
+      "from": 0,
+      "label": "Mild",
+      "to": 100,
+      "tone": "same"
+     },
+     {
+      "from": 100,
+      "label": "Moderate → nephrology",
+      "to": 250,
+      "tone": "same"
+     },
+     {
+      "from": 250,
+      "label": "Severe → biopsy if ≥4 wk",
+      "to": 300,
+      "tone": "new"
+     }
+    ],
+    "type": "ranges",
+    "unit": "mg/mmol UP:UC"
+   },
+   "guideline": "European consensus-based recommendations for diagnosis and treatment of IgA vasculitis – the SHARE initiative (Ozen S et al., Rheumatology 2019;58(9):1607–1616)",
+   "impact": "Stable",
+   "links": [
+    {
+     "t": "PubMed – Ozen et al. 2019",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30879080/"
+    }
+   ],
+   "now": "BP, urinalysis and early-morning urine protein:creatinine (UP:UC) at diagnosis and for at least 6–12 months. Nephrology referral for UP:UC 100–250 mg/mmol or impaired GFR; kidney biopsy for severe proteinuria (>250 mg/mmol for ≥4 weeks), persistent moderate proteinuria or GFR <80. Steroids for orchitis, cerebral vasculitis or pulmonary haemorrhage, and may be considered for severe abdominal pain or rectal bleeding. No steroids to prevent nephritis.",
+   "old": "First international consensus (2019); no revision found.",
+   "org": "SHARE initiative",
+   "overview": {
+    "about": "Paediatric rheumatology consensus from the European SHARE initiative (Rheumatology, 2019), developed with EULAR methods, giving 7 diagnostic and 19 treatment recommendations for children with IgA vasculitis.",
+    "recs": [
+     "Skin biopsy only for atypical rash or to exclude other diagnoses.",
+     "At diagnosis and for ≥6–12 months: BP, urinalysis and early-morning UP:UC; eGFR by the Schwartz formula.",
+     "Kidney biopsy for severe proteinuria (>250 mg/mmol for ≥4 weeks), persistent moderate proteinuria (100–250 mg/mmol) or impaired GFR.",
+     "Adequate analgesia; steroids for orchitis, cerebral vasculitis, pulmonary haemorrhage or other severe organ disease.",
+     "ACE inhibitor or ARB for proteinuria persisting more than 3 months.",
+     "Treat nephritis by severity with prednisolone, IV methylprednisolone, azathioprine, MMF or IV cyclophosphamide."
+    ]
+   },
+   "points": [
+    "Paracetamol and NSAIDs are not contraindicated with normal kidney function or isolated microscopic haematuria; avoid NSAIDs with GI bleeding.",
+    "Prednisolone 1–2 mg/kg/day (e.g. 1–2 weeks, then taper); IV methylprednisolone 10–30 mg/kg (max 1 g/day) for 3 days in severe cases.",
+    "Persistent proteinuria (>3 months): consider an ACE inhibitor or ARB.",
+    "Mild nephritis: oral prednisolone first; moderate: prednisolone or IV methylprednisolone with azathioprine, MMF or IV cyclophosphamide by biopsy; severe: IV cyclophosphamide with steroids.",
+    "Severe abdominal pain: ultrasound to exclude intussusception before steroids."
+   ],
+   "rev": 1,
+   "since": 2019,
+   "summary": "First international recommendations for childhood IgA vasculitis: monitor every child for kidney involvement for at least 6–12 months, give proper analgesia, and use steroids for specific organ-threatening features, not to prevent nephritis.",
+   "tip": "Write a 6–12 month BP and early-morning urine follow-up plan at the first visit, even when the first urinalysis is normal.",
+   "title": "IgA vasculitis (Henoch-Schönlein purpura)",
+   "updated": "2026-12-14",
+   "year": 2019
+  },
+  {
    "id": "emr-itp",
    "cat": "emr",
    "change": "unchanged",
@@ -1061,49 +1140,41 @@
   {
    "id": "emr-pals",
    "cat": "emr",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "title": "PALS: arrest & post-ROSC",
-   "org": "AHA/AAP",
-   "year": 2025,
-   "guideline": "Pediatric ALS 2025",
-   "impact": "Moderate",
-   "summary": "Give epinephrine early in non-shockable rhythms, use physiological targets during CPR, and follow children up for longer after ROSC.",
-   "old": "General advice to give epinephrine early and avoid hypotension.",
-   "now": "Epinephrine as soon as possible in non-shockable arrest. With an arterial line, target diastolic BP ≥25 mmHg in infants and ≥30 mmHg in children. After ROSC, keep SBP/MAP above the 10th centile for age.",
-   "points": [
-    "Don't use EtCO₂ alone to decide when to stop resuscitation.",
-    "Use EEG within 72 h as part of multimodal neuroprognostication.",
-    "Assess physical, cognitive and emotional recovery through the first year.",
-    "New recommendations cover life-threatening asthma and hypo/hyperthermia arrests."
-   ],
-   "tip": "Add the age-wise 10th-centile BP to the post-arrest checklist.",
+   "change": "changed",
+   "fulltext": {
+    "t": "AHA/AAP 2025 Part 8: Pediatric ALS – full text",
+    "u": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-advanced-life-support"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "mmHg",
-    "max": 35,
     "items": [
      {
       "label": "Infant DBP",
-      "val": 25,
+      "text": "≥25",
       "tone": "new",
-      "text": "≥25"
+      "val": 25
      },
      {
       "label": "Child DBP",
-      "val": 30,
+      "text": "≥30",
       "tone": "new",
-      "text": "≥30"
+      "val": 30
      }
-    ]
+    ],
+    "max": 35,
+    "type": "bars",
+    "unit": "mmHg"
    },
+   "guideline": "Pediatric ALS 2025",
+   "impact": "Moderate",
    "links": [
     {
      "t": "2025 AHA updates (summary)",
      "u": "https://www.pocketprep.com/posts/2025-aha-guideline-updates/"
     }
    ],
-   "change": "changed",
+   "now": "Epinephrine as soon as possible in non-shockable arrest. With an arterial line, target diastolic BP ≥25 mmHg in infants and ≥30 mmHg in children. After ROSC, keep SBP/MAP above the 10th centile for age.",
+   "old": "General advice to give epinephrine early and avoid hypotension.",
+   "org": "AHA/AAP",
    "overview": {
     "about": "AHA/AAP 2025 pediatric advanced life support: cardiac arrest and post-arrest care.",
     "recs": [
@@ -1114,7 +1185,19 @@
      "After ROSC: SBP/MAP above the 10th centile, normoxia, normocarbia, avoid fever; EEG for neuroprognostication.",
      "Follow survivors' recovery through the first year."
     ]
-   }
+   },
+   "points": [
+    "Don't use EtCO₂ alone to decide when to stop resuscitation.",
+    "Use EEG within 72 h as part of multimodal neuroprognostication.",
+    "Assess physical, cognitive and emotional recovery through the first year.",
+    "New recommendations cover life-threatening asthma and hypo/hyperthermia arrests."
+   ],
+   "rev": 2,
+   "summary": "Give epinephrine early in non-shockable rhythms, use physiological targets during CPR, and follow children up for longer after ROSC.",
+   "tip": "Add the age-wise 10th-centile BP to the post-arrest checklist.",
+   "title": "PALS: arrest & post-ROSC",
+   "updated": "2026-12-07",
+   "year": 2025
   },
   {
    "id": "emr-paracetamol",
@@ -1259,6 +1342,79 @@
    }
   },
   {
+   "id": "emr-sepsis-nice",
+   "cat": "emr",
+   "change": "changed",
+   "fulltext": {
+    "t": "NICE NG254 – full guideline PDF",
+    "u": "https://www.nice.org.uk/guidance/ng254/resources/suspected-sepsis-in-under-16s-recognition-diagnosis-and-early-management-pdf-66144017065669"
+   },
+   "graphic": {
+    "steps": [
+     {
+      "d": "Senior review, lactate, cultures",
+      "t": "Any high-risk criterion"
+     },
+     {
+      "d": "Antibiotic + 10 mL/kg bolus",
+      "t": "Within 1 hour"
+     },
+     {
+      "d": "Lactate within 1 h; >2 = high risk",
+      "t": "2+ moderate criteria"
+     },
+     {
+      "d": "Hourly reassessment; senior review by 3 h",
+      "t": "Lactate ≤2"
+     }
+    ],
+    "type": "flow"
+   },
+   "guideline": "NICE NG254: Suspected sepsis in under 16s: recognition, diagnosis and early management (November 2025; partially replaces NG51, 2016)",
+   "impact": "Minor",
+   "links": [
+    {
+     "t": "NICE NG254",
+     "u": "https://www.nice.org.uk/guidance/ng254"
+    },
+    {
+     "t": "NG254 – managing suspected sepsis",
+     "u": "https://www.nice.org.uk/guidance/ng254/chapter/Managing-suspected-sepsis"
+    },
+    {
+     "t": "NG254 update information",
+     "u": "https://www.nice.org.uk/guidance/ng254/chapter/Update-information"
+    }
+   ],
+   "now": "High risk: senior review, blood gas with lactate and cultures, broad-spectrum antibiotic and IV fluid bolus within 1 hour. Moderate-to-high risk: clinician review with venous lactate within 1 hour; lactate >2 mmol/L = treat as high risk. Bolus 10 mL/kg over <10 min (max 250 mL); newborns 10–20 mL/kg.",
+   "old": "NICE NG51 (2016) covered adults and children in one guideline, using the same high, moderate-to-high and low risk approach.",
+   "org": "NICE",
+   "overview": {
+    "about": "NICE (UK) guideline NG254, published 19 November 2025, on recognising, diagnosing and initially managing suspected sepsis in children and young people under 16; it was split from the all-ages NG51 (2016).",
+    "recs": [
+     "Assess risk with age-specific high and moderate-to-high risk criteria; consider an early warning score in any setting.",
+     "High risk: urgent senior review; venous blood gas with glucose and lactate, blood culture, FBC, CRP, U&E, LFTs and clotting.",
+     "High risk: broad-spectrum antimicrobial and IV fluid bolus within 1 hour of meeting a high-risk criterion.",
+     "Moderate-to-high risk (2+ criteria): clinician review of venous lactate within 1 hour; lactate >2 mmol/L → manage as high risk; otherwise senior review of antibiotics within 3 hours.",
+     "Fluid bolus 10 mL/kg over <10 min (max 250 mL); newborns 10–20 mL/kg.",
+     "Ceftriaxone 80 mg/kg once daily (max 4 g) outside the newborn period; add Listeria cover under 3 months."
+    ]
+   },
+   "points": [
+    "High-risk examples (under 5): grunting, apnoea, SpO₂ <90% in air, RR ≥60 (<1 y), HR ≥160 (<1 y) or <60, mottled/ashen skin, non-blanching rash, temperature <36 °C, or ≥38 °C under 3 months.",
+    "Empirical: ceftriaxone 80 mg/kg once daily (max 4 g); add amoxicillin or ampicillin for Listeria under 3 months.",
+    "Newborns: benzylpenicillin + gentamicin in the first 72 h; community-acquired under 28 days ceftriaxone 50 mg/kg (or cefotaxime).",
+    "Parenteral antibiotics for any baby under 1 month with fever, and at 1–3 months if unwell or WBC <5 or >15 ×10⁹/L.",
+    "NICE is updating the guideline around the national paediatric early warning score (PEWS)."
+   ],
+   "rev": 1,
+   "summary": "NICE split its 2016 all-ages sepsis guideline; the under-16s version keeps risk stratification, with antibiotics and a 10 mL/kg fluid bolus within 1 hour for high-risk children.",
+   "tip": "Make the 1-hour clock visible in casualty: lactate, blood culture, ceftriaxone and a 10 mL/kg bolus for any child meeting a high-risk criterion, then reassess.",
+   "title": "Suspected sepsis in under 16s (NICE)",
+   "updated": "2026-12-07",
+   "year": 2025
+  },
+  {
    "id": "emr-sickle",
    "cat": "emr",
    "rev": 2,
@@ -1324,6 +1480,89 @@
     "t": "NHLBI Expert Panel Report 2014 – page with full PDF",
     "u": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
    }
+  },
+  {
+   "id": "emr-sickle-who",
+   "cat": "emr",
+   "change": "changed",
+   "fulltext": {
+    "t": "WHO 2026 – publication page (free PDF)",
+    "u": "https://www.who.int/publications/i/item/9789240122666"
+   },
+   "graphic": {
+    "max": 19,
+    "rows": [
+     {
+      "label": "Penicillin prophylaxis",
+      "pts": [
+       0,
+       5
+      ],
+      "tone": "new"
+     },
+     {
+      "label": "Hydroxyurea",
+      "pts": [
+       0.75,
+       19
+      ],
+      "tone": "new"
+     },
+     {
+      "label": "Annual TCD",
+      "pts": [
+       2,
+       16
+      ],
+      "tone": "new"
+     }
+    ],
+    "type": "timeline",
+    "unit": "years"
+   },
+   "guideline": "WHO consolidated guidelines for the management of common childhood illness: management of sickle-cell disease in children and adolescents (May 2026)",
+   "impact": "Moderate",
+   "links": [
+    {
+     "t": "WHO publication page (May 2026)",
+     "u": "https://www.who.int/publications/i/item/9789240122666"
+    },
+    {
+     "t": "BIGG-rec – hydroxyurea recommendation",
+     "u": "https://bigg-rec.bvsalud.org/en/recommendations/b258b8b6b93b2f91a801aac49473b97dbcf779a0"
+    },
+    {
+     "t": "TIF news on the WHO guideline",
+     "u": "https://thalassaemia.org.cy/news/new-who-guidelines-strengthening-global-guidance-for-paediatric-and-adolescent-sickle-cell-disease-care/"
+    }
+   ],
+   "now": "Hydroxyurea for all children 9 months–19 years with sickle-cell anaemia regardless of severity (strong). Penicillin prophylaxis under 5 years even if vaccinated; after 5 years only if pneumococcal vaccination is incomplete, after splenectomy or prior invasive pneumococcal infection. Annual TCD at 2–16 years (strong). Transfusion added to standard therapy for acute chest syndrome (conditional).",
+   "old": "There was no WHO guideline for children with sickle-cell disease; clinicians relied on national guidance and the NHLBI 2014 expert panel report.",
+   "org": "WHO",
+   "overview": {
+    "about": "World Health Organization guideline published in May 2026, part of its consolidated guidelines for common childhood illness, on diagnosing and managing sickle-cell disease in children and adolescents aged 0–19 years, with a focus on resource-limited settings.",
+    "recs": [
+     "Hydroxyurea for children and adolescents aged 9 months–19 years with sickle-cell anaemia, regardless of clinical severity (strong recommendation).",
+     "Prophylactic oral or IM penicillin for children under 5 years with SCD, regardless of pneumococcal vaccination (conditional).",
+     "Over 5 years: penicillin only if pneumococcal vaccination is incomplete, after splenectomy or prior invasive pneumococcal infection (conditional).",
+     "Annual transcranial Doppler screening for children 2–16 years with sickle-cell anaemia and no prior abnormal TCD (strong).",
+     "Acute chest syndrome: add blood transfusion to standard therapy (conditional).",
+     "Recurrent pain: regular transfusion with iron chelation is suggested (conditional)."
+    ]
+   },
+   "points": [
+    "15 GRADE recommendations in seven areas: point-of-care diagnosis, infection prevention, hydroxyurea, pain, acute chest syndrome, stroke, screening for complications.",
+    "Point-of-care tests (lateral flow immunoassays, micro-engineered Hb electrophoresis) support early diagnosis in low-resource settings.",
+    "Penicillin after 5 years is not recommended in fully vaccinated children without extra risk factors (conditional).",
+    "Recurrent pain: regular transfusion with iron chelation is suggested (conditional, very low certainty).",
+    "Acute chest syndrome: weigh transfusion by severity (severe hypoxaemia, severe anaemia, stroke, deterioration) with shared decision-making."
+   ],
+   "rev": 1,
+   "summary": "WHO's first guideline on sickle-cell disease in children 0–19 years: hydroxyurea from 9 months for all with sickle-cell anaemia, penicillin prophylaxis under 5 years, and annual TCD from 2 to 16 years.",
+   "tip": "Under India's National Sickle Cell Anaemia Elimination Mission, start hydroxyurea from 9 months in every child with sickle-cell anaemia, keep penicillin going until 5 years, and book yearly TCD from age 2 where available.",
+   "title": "Sickle cell disease in children: WHO 2026",
+   "updated": "2026-12-07",
+   "year": 2026
   },
   {
    "id": "emr-snakebite",
@@ -1462,54 +1701,75 @@
   {
    "id": "emr-t1d",
    "cat": "emr",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "changed",
-   "title": "Type 1 diabetes glycaemic targets",
-   "org": "ISPAD",
-   "year": 2022,
-   "guideline": "ISPAD Clinical Practice Consensus Guidelines 2022",
-   "impact": "Moderate",
-   "summary": "A tighter HbA1c target, with time-in-range as a new goal.",
-   "old": "ISPAD 2018: HbA1c <7.5%.",
-   "now": "HbA1c <7% (53 mmol/mol); <6.5% where safely achievable. CGM: time in range (70–180 mg/dL) >70%; time below 70 mg/dL <4%.",
-   "points": [
-    "CGM recommended for all children where available.",
-    "Individualise targets for hypoglycaemia risk."
-   ],
-   "tip": "Ask about hypos at every visit before tightening targets.",
+   "fulltext": {
+    "t": "ISPAD 2024 Glycemic Targets – Horm Res Paediatr",
+    "u": "https://karger.com/hrp/article/97/6/546/918393"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "% HbA1c",
-    "min": 6,
-    "max": 8,
     "items": [
      {
       "label": "2018",
-      "val": 7.5,
+      "text": "<7.5%",
       "tone": "old",
-      "text": "<7.5%"
+      "val": 7.5
      },
      {
       "label": "2022",
-      "val": 7,
+      "text": "<7.0%",
+      "tone": "old",
+      "val": 7
+     },
+     {
+      "label": "2024 (with tech)",
+      "text": "≤6.5%",
       "tone": "new",
-      "text": "<7.0%"
+      "val": 6.5
      }
+    ],
+    "max": 8,
+    "min": 6,
+    "type": "bars",
+    "unit": "% HbA1c"
+   },
+   "guideline": "ISPAD Clinical Practice Consensus Guidelines 2024: Glycemic Targets (Horm Res Paediatr, December 2024; updates 2022)",
+   "impact": "Moderate",
+   "links": [
+    {
+     "t": "ISPAD 2024 Glycemic Targets",
+     "u": "https://karger.com/hrp/article/97/6/546/918393"
+    },
+    {
+     "t": "ISPAD 2024 Glucose Monitoring chapter (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11854985/"
+    }
+   ],
+   "now": "HbA1c ≤6.5% (48 mmol/mol) when safely achievable with CGM/automated insulin delivery or without extra burden; otherwise ≤7.0% (53 mmol/mol). CGM: time in range 70–180 mg/dL >70%, below 70 mg/dL <4%, below 54 mg/dL <1%.",
+   "old": "ISPAD 2022: HbA1c <7% (53 mmol/mol), <6.5% where safely achievable. ISPAD 2018: <7.5%.",
+   "org": "ISPAD",
+   "overview": {
+    "about": "ISPAD 2024 consensus chapter (Hormone Research in Paediatrics, published online 19 December 2024) on glycaemic targets for children and adolescents with diabetes.",
+    "recs": [
+     "HbA1c ≤6.5% (48 mmol/mol) if safely achievable with advanced technology or without added burden.",
+     "Otherwise HbA1c ≤7.0% (53 mmol/mol).",
+     "CGM time in range (70–180 mg/dL) >70%.",
+     "Time below 70 mg/dL <4% and below 54 mg/dL <1%.",
+     "Individualise targets to the family's challenges and resources.",
+     "Time in tight range (3.9–8 mmol/L) is an emerging metric."
     ]
    },
-   "links": [],
-   "overview": {
-    "about": "ISPAD 2022 consensus guidelines: glycaemic targets and monitoring in children with type 1 diabetes.",
-    "recs": [
-     "HbA1c target <7% (53 mmol/mol); <6.5% if achievable without hypoglycaemia.",
-     "CGM targets: time in range 70–180 mg/dL >70%; time below 70 mg/dL <4%, below 54 mg/dL <1%.",
-     "CGM and insulin pumps or automated insulin delivery recommended where available.",
-     "Check HbA1c every 3 months.",
-     "Screen for thyroid and coeliac disease at diagnosis and regularly.",
-     "Treat hypoglycaemia with ~0.3 g/kg fast-acting glucose; provide education and psychosocial support."
-    ]
-   }
+   "points": [
+    "≤6.5% target graded C; ≤7.0% graded A.",
+    "Time in range may need to exceed 80% to reach HbA1c 6.5%.",
+    "New metric: time in tight range (3.9–8 mmol/L); >55% may be needed for 6.5% (needs validation).",
+    "Targets are individualised to the burden on the child and caregivers; the chapter adds discussion of excess body weight."
+   ],
+   "rev": 2,
+   "summary": "ISPAD 2024 makes HbA1c ≤6.5% the target where it can be reached safely with CGM and automated insulin delivery, keeping ≤7.0% otherwise.",
+   "tip": "Most Indian children without CGM or pumps should aim for HbA1c ≤7.0% safely; ask about hypos at every visit before tightening targets.",
+   "title": "Type 1 diabetes glycaemic targets",
+   "updated": "2026-12-07",
+   "year": 2024
   },
   {
    "id": "emr-t1d-who",
@@ -1826,46 +2086,39 @@
   {
    "id": "imm-bronch",
    "cat": "imm",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "title": "Bronchiolitis: oxygen & high flow",
-   "org": "WHO / PREDICT",
-   "year": 2026,
-   "guideline": "WHO consolidated childhood illness 2026 · Australasian 2025",
-   "impact": "Moderate",
-   "summary": "Start with standard low-flow oxygen. Use high flow only if hypoxaemia or severe distress persists.",
-   "old": "High flow often started early; criteria varied between units.",
-   "now": "WHO 2026: HFNC is suggested over standard oxygen for hospitalised children <2 y when SpO₂ stays <90% despite low-flow O₂, or distress is severe.",
-   "points": [
-    "Starting HFNC flow is usually 2 L/kg/min, weight-based.",
-    "Supportive care is still the core. Salbutamol, steroids and hypertonic saline are not routine.",
-    "Monitor RR, HR, SpO₂, FiO₂ and work of breathing regularly while on HFNC."
-   ],
-   "tip": "Write HFNC start and stop criteria into the ward protocol.",
+   "change": "changed",
+   "fulltext": {
+    "t": "Australasian Bronchiolitis Guideline 2025 – full text (PMC)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12397848/"
+   },
    "graphic": {
-    "type": "flow",
     "steps": [
      {
-      "t": "SpO₂ <90%",
-      "d": "Standard low-flow O₂"
+      "d": "Standard low-flow O₂",
+      "t": "SpO₂ <90%"
      },
      {
-      "t": "Still <90% or severe distress",
-      "d": "HFNC ~2 L/kg/min"
+      "d": "HFNC ~2 L/kg/min",
+      "t": "Still <90% or severe distress"
      },
      {
-      "t": "Failing HFNC",
-      "d": "PICU"
+      "d": "PICU",
+      "t": "Failing HFNC"
      }
-    ]
+    ],
+    "type": "flow"
    },
+   "guideline": "WHO consolidated childhood illness 2026 · Australasian 2025",
+   "impact": "Moderate",
    "links": [
     {
      "t": "Australasian Bronchiolitis Guideline 2025",
      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12397848/"
     }
    ],
-   "change": "changed",
+   "now": "WHO 2026: HFNC is suggested over standard oxygen for hospitalised children <2 y when SpO₂ stays <90% despite low-flow O₂, or distress is severe.",
+   "old": "High flow often started early; criteria varied between units.",
+   "org": "WHO / PREDICT",
    "overview": {
     "about": "Management of bronchiolitis in children under 2 years: WHO 2026 consolidated guideline, AAP 2014 and the Australasian 2025 update.",
     "recs": [
@@ -1876,7 +2129,18 @@
      "No routine salbutamol, adrenaline, steroids or antibiotics.",
      "Prevention: RSV immunisation, hand hygiene, breastfeeding and avoiding tobacco smoke."
     ]
-   }
+   },
+   "points": [
+    "Starting HFNC flow is usually 2 L/kg/min, weight-based.",
+    "Supportive care is still the core. Salbutamol, steroids and hypertonic saline are not routine.",
+    "Monitor RR, HR, SpO₂, FiO₂ and work of breathing regularly while on HFNC."
+   ],
+   "rev": 2,
+   "summary": "Start with standard low-flow oxygen. Use high flow only if hypoxaemia or severe distress persists.",
+   "tip": "Write HFNC start and stop criteria into the ward protocol.",
+   "title": "Bronchiolitis: oxygen & high flow",
+   "updated": "2026-12-07",
+   "year": 2026
   },
   {
    "id": "imm-cap",
@@ -2257,6 +2521,77 @@
     "t": "IAP-ACVIP 2025, Indian Pediatrics 2026 – PDF",
     "u": "https://www.indianpediatrics.net/may2026/311.pdf"
    }
+  },
+  {
+   "id": "imm-headlice",
+   "cat": "imm",
+   "change": "unchanged",
+   "fulltext": {
+    "t": "Pediatrics 2022 – publisher page",
+    "u": "https://doi.org/10.1542/peds.2022-059282"
+   },
+   "graphic": {
+    "footer": "Repeat on day 9–10 if live lice persist",
+    "items": [
+     {
+      "d": "≥2 months, first line",
+      "t": "Permethrin 1%"
+     },
+     {
+      "d": "≥6 months, single use",
+      "t": "Ivermectin 0.5% lotion"
+     },
+     {
+      "d": "≥6 months",
+      "t": "Spinosad 0.9%"
+     },
+     {
+      "d": "≥6 years, flammable",
+      "t": "Malathion 0.5%"
+     }
+    ],
+    "type": "grid"
+   },
+   "guideline": "AAP Clinical Report: Head Lice (Nolt D et al., Pediatrics 2022;150(4):e2022059282; replaces 2015)",
+   "impact": "Stable",
+   "links": [
+    {
+     "t": "PubMed – Nolt et al., Pediatrics 2022",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36156158/"
+    },
+    {
+     "t": "AAP news release (2022)",
+     "u": "https://aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-updates-report-on-controlling-and-treating-head-lice-in-children-adolescents"
+    }
+   ],
+   "now": "Diagnose only with a live louse or nits within ~1 cm of the scalp. First line: permethrin 1% (≥2 months) or pyrethrins + piperonyl butoxide (≥2 years), repeated on day 9–10 if live lice persist. Alternatives: ivermectin 0.5% lotion or spinosad 0.9% (≥6 months), malathion 0.5% (≥6 years); oral ivermectin only after topical failure. No 'no-nit' school policies.",
+   "old": "Revises the 2015 AAP report (which followed 2010); the 2022 version added newer agents and a management algorithm. No revision since.",
+   "org": "AAP",
+   "overview": {
+    "about": "AAP clinical report (Pediatrics, October 2022) from the Committee on Infectious Diseases, Committee on Practice and Ambulatory Medicine and Section on Dermatology on diagnosing and treating head lice in children and adolescents.",
+    "recs": [
+     "Diagnose by seeing live lice or viable nits (within ~1 cm of the scalp); treat only proven or highly suspected infestation.",
+     "Permethrin 1% lotion (≥2 months) first line, 10 minutes on damp hair; repeat on day 9–10 if live lice are seen.",
+     "Alternatives: ivermectin 0.5% lotion (≥6 months, single application), spinosad 0.9% (≥6 months), malathion 0.5% (≥6 years).",
+     "Oral ivermectin only when topical agents fail.",
+     "No exclusion from school; abandon no-nit policies and routine school screening.",
+     "Examine household contacts; limited cleaning of recently used items only."
+    ]
+   },
+   "points": [
+    "Children should not miss school; no-nit policies and routine school screening should be abandoned.",
+    "Check all household members; treat those with live lice or nits within 1 cm of the scalp, and anyone sharing the bed.",
+    "Wash only items used in the 2 days before treatment in hot water, or bag them for 2 weeks; no pediculicide sprays.",
+    "Pyrethroid resistance is common; switch to a non-pyrethroid agent after treatment failure.",
+    "Oral ivermectin: for children above 15 kg, with caution below that weight."
+   ],
+   "rev": 1,
+   "since": 2022,
+   "summary": "Head lice are a nuisance, not a health hazard: treat a confirmed infestation with an age-appropriate pediculicide and never keep a child out of school.",
+   "tip": "Teach wet-combing with a fine-toothed nit comb alongside permethrin, and warn families against kerosene or agricultural insecticides as home remedies.",
+   "title": "Head lice",
+   "updated": "2026-12-14",
+   "year": 2022
   },
   {
    "id": "imm-hiv",
@@ -2691,59 +3026,143 @@
   {
    "id": "imm-ors",
    "cat": "imm",
-   "rev": 2,
-   "updated": "2026-12-06",
-   "change": "unchanged",
-   "since": 2004,
-   "title": "Diarrhoea: low-osmolarity ORS + zinc",
-   "org": "WHO / UNICEF",
-   "year": 2004,
-   "guideline": "WHO/UNICEF joint statement 2004",
-   "impact": "Stable",
-   "summary": "Low-osmolarity ORS and 10–14 days of zinc for every child with diarrhoea.",
-   "old": "Unchanged since 2004 (before: standard ORS 311 mOsm/L).",
-   "now": "Low-osmolarity ORS (245 mOsm/L). Zinc 10 mg/day under 6 months, 20 mg/day from 6 months, for 10–14 days. Continue feeding.",
-   "points": [
-    "No routine antibiotics; treat dysentery and suspected cholera.",
-    "Antidiarrhoeal and antiemetic drugs not routine.",
-    "Plan A/B/C by dehydration status."
-   ],
-   "tip": "Zinc for the full 10–14 days lowers diarrhoea over the next 2–3 months.",
+   "change": "changed",
+   "fulltext": {
+    "t": "WHO 2024 – publication page (free PDF)",
+    "u": "https://www.who.int/publications/i/item/9789240103412"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "mg/day",
-    "max": 22,
     "items": [
      {
-      "label": "Zinc <6 mo",
-      "val": 10,
-      "tone": "same",
-      "text": "10 mg"
+      "label": "2004, ≥6 mo",
+      "text": "20 mg",
+      "tone": "old",
+      "val": 20
      },
      {
-      "label": "Zinc ≥6 mo",
-      "val": 20,
-      "tone": "same",
-      "text": "20 mg"
+      "label": "2004, <6 mo",
+      "text": "10 mg",
+      "tone": "old",
+      "val": 10
+     },
+     {
+      "label": "2024, all ages",
+      "text": "5 mg",
+      "tone": "new",
+      "val": 5
      }
-    ]
+    ],
+    "max": 22,
+    "type": "bars",
+    "unit": "mg/day zinc"
    },
-   "links": [],
+   "guideline": "WHO Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (31 December 2024; updates the WHO/UNICEF 2004 joint statement)",
+   "impact": "Moderate",
+   "links": [
+    {
+     "t": "WHO/UNICEF 2004 joint statement",
+     "u": "https://www.who.int/publications/i/item/WHO_FCH_CAH_04.7"
+    },
+    {
+     "t": "Lower-dose zinc trial (PMC)",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7466932/"
+    },
+    {
+     "t": "BIGG-rec – zinc 5 mg recommendation",
+     "u": "https://bigg-rec.bvsalud.org/fr/recommendations/f4943ff9b8f5dcad87db54fdb52c674a01895016"
+    }
+   ],
+   "now": "Low-osmolarity ORS for acute watery diarrhoea with dehydration (strong). Adjunctive oral zinc for acute watery and persistent diarrhoea (strong) at 5 mg daily for up to 14 days (conditional). No routine antibiotics or probiotics for acute watery diarrhoea; antibiotics for diarrhoea with blood.",
+   "old": "WHO/UNICEF 2004: low-osmolarity ORS (245 mOsm/L) plus zinc 10 mg/day under 6 months and 20 mg/day from 6 months for 10–14 days.",
+   "org": "WHO",
    "overview": {
-    "about": "WHO/UNICEF 2004 joint statement on the clinical management of acute diarrhoea in children.",
+    "about": "WHO GRADE guideline (31 December 2024) consolidating and updating recommendations on managing pneumonia and diarrhoea in children up to 10 years of age; this card covers diarrhoea.",
     "recs": [
-     "Assess dehydration: Plan A (home), Plan B (ORS 75 mL/kg over 4 h), Plan C (IV Ringer lactate 100 mL/kg).",
-     "Use low-osmolarity ORS (245 mOsm/L).",
-     "Zinc for 10–14 days: 10 mg/day under 6 months, 20 mg/day from 6 months.",
-     "Continue breastfeeding and normal feeding.",
-     "Antibiotics only for bloody diarrhoea (dysentery) or suspected cholera; no antidiarrhoeal drugs.",
-     "Teach danger signs for return."
+     "Acute watery diarrhoea with dehydration: low-osmolarity ORS (strong).",
+     "Adjunctive oral zinc for acute watery and for persistent diarrhoea (strong).",
+     "Zinc dose: 5 mg daily for up to 14 days (conditional, low certainty).",
+     "No routine antibiotics for acute watery diarrhoea (conditional).",
+     "Antibiotics for diarrhoea with blood in the stool.",
+     "No probiotics for acute watery diarrhoea (conditional)."
     ]
    },
+   "points": [
+    "The 5 mg dose follows the Zinc Therapeutic Dose Trial (India and Tanzania, 4500 children 6–59 months): as effective as 20 mg with less vomiting.",
+    "Applies to children up to 10 years, not only under-5s.",
+    "Antibiotics: suggested against in acute watery diarrhoea (conditional); recommended for diarrhoea with blood.",
+    "Probiotics: suggested against in acute watery diarrhoea; no recommendation for persistent diarrhoea.",
+    "Plan A/B/C rehydration by dehydration status and continued feeding remain standard WHO practice."
+   ],
+   "rev": 3,
+   "summary": "WHO 2024 keeps low-osmolarity ORS and zinc for every child with diarrhoea but lowers the zinc dose to 5 mg daily, which works as well with less vomiting, and covers children up to 10 years.",
+   "tip": "Most zinc products in India are 20 mg dispersible tablets; WHO now suggests 5 mg, so follow national IMNCI/MoHFW guidance as it is updated and make sure the full course is completed.",
+   "title": "Diarrhoea: low-osmolarity ORS + zinc",
+   "updated": "2026-12-14",
+   "year": 2024
+  },
+  {
+   "id": "imm-pneumonia-who",
+   "cat": "imm",
+   "change": "changed",
    "fulltext": {
-    "t": "WHO/UNICEF 2004 joint statement – free PDF",
-    "u": "https://www.who.int/publications/i/item/WHO_FCH_CAH_04.7"
-   }
+    "t": "WHO 2024 – publication page (free PDF)",
+    "u": "https://www.who.int/publications/i/item/9789240103412"
+   },
+   "graphic": {
+    "steps": [
+     {
+      "d": "Oral amoxicillin 3 or 5 days",
+      "t": "Fast breathing only"
+     },
+     {
+      "d": "Oral amoxicillin 5 days, outpatient",
+      "t": "Chest indrawing, no danger sign"
+     },
+     {
+      "d": "Refer to a health facility",
+      "t": "Any danger sign"
+     }
+    ],
+    "type": "flow"
+   },
+   "guideline": "WHO Guideline on management of pneumonia and diarrhoea in children up to 10 years of age (31 December 2024)",
+   "impact": "Minor",
+   "links": [
+    {
+     "t": "Guideline Central summary",
+     "u": "https://guidelinecentral.com/guideline/4223408"
+    },
+    {
+     "t": "BIGG-rec – fast-breathing recommendation",
+     "u": "https://bigg-rec.bvsalud.org/en/recommendations/f9a6674d34bb16250a767d1f4cd73850523fe89e"
+    }
+   ],
+   "now": "Fast breathing only: oral amoxicillin for 3 or 5 days (strong). Chest indrawing without danger signs: 5 days of oral amoxicillin as outpatient rather than injectable antibiotics in hospital (strong); community health workers may treat with follow-up visits (conditional). Without pulse oximetry, judge hypoxaemia from a combination of clinical signs (conditional).",
+   "old": "WHO 2014 revised classification: fast-breathing pneumonia – oral amoxicillin for 5 days (3 days in low-HIV settings); chest indrawing without danger signs – oral amoxicillin for 5 days at home.",
+   "org": "WHO",
+   "overview": {
+    "about": "WHO GRADE guideline published 31 December 2024 on managing pneumonia and diarrhoea in children up to 10 years; this card covers pneumonia in children aged 2–59 months, for facilities and community health workers.",
+    "recs": [
+     "Fast-breathing pneumonia (no chest indrawing or danger signs): oral amoxicillin for 3 or 5 days.",
+     "Chest indrawing without danger signs: 5 days of oral amoxicillin as outpatient rather than inpatient injectable antibiotics.",
+     "Where functional CHW programmes exist: community-based treatment with oral amoxicillin and follow-up visits (conditional).",
+     "Where pulse oximetry is unavailable: assess hypoxaemia with a combination of clinical signs (conditional, very low certainty).",
+     "Amoxicillin: at least 40 mg/kg per dose twice daily.",
+     "Children with danger signs need referral to a health facility."
+    ]
+   },
+   "points": [
+    "Amoxicillin dose unchanged: at least 40 mg/kg per dose twice daily (80 mg/kg/day).",
+    "Danger signs: unable to drink or breastfeed, vomits everything, convulsions, lethargy or unconsciousness, stridor or hypoxaemia.",
+    "No recommendation yet on lung ultrasound, digital auscultation or cough-sound algorithms.",
+    "Children 5–9 years: evidence gaps on assessment and antibiotic choice, so no new recommendation."
+   ],
+   "rev": 1,
+   "summary": "WHO allows 3 or 5 days of oral amoxicillin for fast-breathing pneumonia, keeps 5 days of outpatient amoxicillin for chest indrawing, and adds community-based care and clinical signs of hypoxaemia where oximeters are lacking.",
+   "tip": "Count the respiratory rate for a full minute (fast breathing ≥50/min at 2–11 months, ≥40/min at 12–59 months); with no danger signs, oral amoxicillin 80 mg/kg/day at home with review is standard.",
+   "title": "Childhood pneumonia: WHO 2024 (2–59 months)",
+   "updated": "2026-12-14",
+   "year": 2024
   },
   {
    "id": "imm-rabies",
@@ -3439,48 +3858,41 @@
   {
    "id": "neo-cord",
    "cat": "neo",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "title": "Deferred cord clamping",
-   "org": "AHA/AAP",
-   "year": 2025,
-   "guideline": "Neonatal Resuscitation 2025 · NRP 9th ed.",
-   "impact": "Major",
-   "summary": "Deferred clamping now ≥60 s for most term and preterm babies who don't need immediate resuscitation.",
-   "old": "Delay clamping ≥30–60 s in vigorous term & preterm babies.",
-   "now": "Delay clamping ≥60 s. 'Initiate cord management plan' is now the first box on the NRP algorithm.",
-   "points": [
-    "Applies to term and preterm babies not needing immediate resuscitation.",
-    "Intact-cord milking may be considered in selected babies when deferred clamping isn't possible. Avoid it below 28 weeks (higher severe IVH risk).",
-    "Dry, stimulate and keep skin-to-skin with the mother during the delay."
-   ],
-   "tip": "Agree on the cord plan in the pre-delivery briefing so the 60 s isn't lost.",
+   "change": "changed",
+   "fulltext": {
+    "t": "AHA/AAP 2025 Part 5: Neonatal Resuscitation – full text",
+    "u": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "s",
-    "max": 70,
     "items": [
      {
       "label": "2020",
-      "val": 30,
+      "text": "≥30 s",
       "tone": "old",
-      "text": "≥30 s"
+      "val": 30
      },
      {
       "label": "2025",
-      "val": 60,
+      "text": "≥60 s",
       "tone": "new",
-      "text": "≥60 s"
+      "val": 60
      }
-    ]
+    ],
+    "max": 70,
+    "type": "bars",
+    "unit": "s"
    },
+   "guideline": "Neonatal Resuscitation 2025 · NRP 9th ed.",
+   "impact": "Major",
    "links": [
     {
      "t": "AAP – NRP guidelines page",
      "u": "https://www.aap.org/en/pedialink/neonatal-resuscitation-program/neonatal-resuscitation-guidelines/"
     }
    ],
-   "change": "changed",
+   "now": "Delay clamping ≥60 s. 'Initiate cord management plan' is now the first box on the NRP algorithm.",
+   "old": "Delay clamping ≥30–60 s in vigorous term & preterm babies.",
+   "org": "AHA/AAP",
    "overview": {
     "about": "AHA/AAP 2025 neonatal resuscitation guideline (NRP 9th edition). Covers every newborn at birth, from preparation and cord management to resuscitation and post-resuscitation care.",
     "recs": [
@@ -3491,7 +3903,18 @@
      "Effective ventilation is the single most important step for a baby who is not breathing or has HR <100/min.",
      "Continue monitoring of breathing, circulation, glucose and temperature after resuscitation."
     ]
-   }
+   },
+   "points": [
+    "Applies to term and preterm babies not needing immediate resuscitation.",
+    "Intact-cord milking may be considered in selected babies when deferred clamping isn't possible. Avoid it below 28 weeks (higher severe IVH risk).",
+    "Dry, stimulate and keep skin-to-skin with the mother during the delay."
+   ],
+   "rev": 2,
+   "summary": "Deferred clamping now ≥60 s for most term and preterm babies who don't need immediate resuscitation.",
+   "tip": "Agree on the cord plan in the pre-delivery briefing so the 60 s isn't lost.",
+   "title": "Deferred cord clamping",
+   "updated": "2026-12-07",
+   "year": 2025
   },
   {
    "id": "neo-ddh",
@@ -3736,26 +4159,12 @@
   {
    "id": "neo-hearing",
    "cat": "neo",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "changed",
-   "title": "Newborn hearing screening",
-   "org": "JCIH",
-   "year": 2019,
-   "guideline": "JCIH Position Statement 2019 (replaces 2007)",
-   "impact": "Minor",
-   "summary": "1-3-6 benchmarks remain; programmes already meeting them should aim for 1-2-3.",
-   "old": "2007: screen by 1 month, diagnose by 3 months, intervene by 6 months.",
-   "now": "Screen by 1 month, audiological diagnosis by 3 months, intervention by 6 months. Where achieved, aim for 1-2-3 months.",
-   "points": [
-    "NICU >5 days: screen with AABR (detects auditory neuropathy).",
-    "Re-screen both ears even if only one failed.",
-    "Monitor babies with risk factors even after passing."
-   ],
-   "tip": "Under RBSK, refer screen-fails to the DEIC for diagnostic BERA.",
+   "fulltext": {
+    "t": "JCIH 2019, J Early Hear Detect Interv – free PDF",
+    "u": "https://digitalcommons.usu.edu/jehdi/vol4/iss2/1"
+   },
    "graphic": {
-    "type": "timeline",
-    "unit": "months",
     "max": 6,
     "rows": [
      {
@@ -3776,9 +4185,16 @@
       ],
       "tone": "new"
      }
-    ]
+    ],
+    "type": "timeline",
+    "unit": "months"
    },
+   "guideline": "JCIH Position Statement 2019 (replaces 2007)",
+   "impact": "Minor",
    "links": [],
+   "now": "Screen by 1 month, audiological diagnosis by 3 months, intervention by 6 months. Where achieved, aim for 1-2-3 months.",
+   "old": "2007: screen by 1 month, diagnose by 3 months, intervene by 6 months.",
+   "org": "JCIH",
    "overview": {
     "about": "Joint Committee on Infant Hearing 2019 position statement on early hearing detection and intervention.",
     "recs": [
@@ -3789,7 +4205,18 @@
      "Monitor babies with risk factors (congenital CMV, family history, exchange transfusion, ECMO, meningitis, craniofacial anomalies) even if they pass.",
      "Programmes already meeting 1-3-6 should aim for 1-2-3 months."
     ]
-   }
+   },
+   "points": [
+    "NICU >5 days: screen with AABR (detects auditory neuropathy).",
+    "Re-screen both ears even if only one failed.",
+    "Monitor babies with risk factors even after passing."
+   ],
+   "rev": 2,
+   "summary": "1-3-6 benchmarks remain; programmes already meeting them should aim for 1-2-3.",
+   "tip": "Under RBSK, refer screen-fails to the DEIC for diagnostic BERA.",
+   "title": "Newborn hearing screening",
+   "updated": "2026-12-07",
+   "year": 2019
   },
   {
    "id": "neo-hemangioma",
@@ -4052,36 +4479,28 @@
   {
    "id": "neo-ptjaundice",
    "cat": "neo",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "unchanged",
-   "since": 2010,
-   "title": "Jaundice in preterm babies (NICE)",
-   "org": "NICE",
-   "year": 2010,
-   "guideline": "NICE CG98 Jaundice in newborn babies under 28 days (2010, updated 2016/2023)",
-   "impact": "Stable",
-   "summary": "Gestation-specific phototherapy and exchange charts from 23 weeks; structure unchanged since 2010.",
-   "old": "Same threshold charts since 2010.",
-   "now": "Use the NICE threshold graph for each completed week of gestation (23 to ≥38 weeks). Phototherapy and exchange lines in µmol/L by age in hours.",
-   "points": [
-    "Don't use TcB under 35 weeks or in the first 24 h; measure serum bilirubin.",
-    "Jaundice in the first 24 h: urgent serum bilirubin.",
-    "Repeat bilirubin 12–18 h after stopping phototherapy."
-   ],
-   "tip": "For ≥35 weeks, many Indian NICUs now use AAP 2022 instead; keep one standard per unit.",
+   "fulltext": {
+    "t": "NICE CG98 – guideline page",
+    "u": "https://www.nice.org.uk/guidance/cg98"
+   },
    "graphic": {
-    "type": "chips",
-    "oldLabel": "Use NICE for",
+    "new": [
+     "≥35 weeks"
+    ],
     "newLabel": "Use AAP 2022 for",
     "old": [
      "<35 weeks"
     ],
-    "new": [
-     "≥35 weeks"
-    ]
+    "oldLabel": "Use NICE for",
+    "type": "chips"
    },
+   "guideline": "NICE CG98 Jaundice in newborn babies under 28 days (2010, updated 2016/2023)",
+   "impact": "Stable",
    "links": [],
+   "now": "Use the NICE threshold graph for each completed week of gestation (23 to ≥38 weeks). Phototherapy and exchange lines in µmol/L by age in hours.",
+   "old": "Same threshold charts since 2010.",
+   "org": "NICE",
    "overview": {
     "about": "NICE CG98 (2010, updated 2016 and 2023) on jaundice in babies under 28 days, including preterm babies from 23 weeks.",
     "recs": [
@@ -4092,7 +4511,98 @@
      "Don't routinely give extra fluids or water during phototherapy.",
      "Prolonged jaundice (>14 days term, >21 days preterm): check conjugated bilirubin."
     ]
-   }
+   },
+   "points": [
+    "Don't use TcB under 35 weeks or in the first 24 h; measure serum bilirubin.",
+    "Jaundice in the first 24 h: urgent serum bilirubin.",
+    "Repeat bilirubin 12–18 h after stopping phototherapy."
+   ],
+   "rev": 2,
+   "since": 2010,
+   "summary": "Gestation-specific phototherapy and exchange charts from 23 weeks; structure unchanged since 2010.",
+   "tip": "For ≥35 weeks, many Indian NICUs now use AAP 2022 instead; keep one standard per unit.",
+   "title": "Jaundice in preterm babies (NICE)",
+   "updated": "2026-12-07",
+   "year": 2010
+  },
+  {
+   "id": "neo-rds",
+   "cat": "neo",
+   "change": "changed",
+   "fulltext": {
+    "t": "Neonatology 2026 – publisher page",
+    "u": "https://karger.com/neo/article/123/4/514/945992/European-Consensus-Guidelines-on-the-Management-of"
+   },
+   "graphic": {
+    "items": [
+     {
+      "label": "<29 wk (2022)",
+      "text": "0.30",
+      "tone": "old",
+      "val": 0.3
+     },
+     {
+      "label": "<29 wk (2025)",
+      "text": "0.60",
+      "tone": "new",
+      "val": 0.6
+     },
+     {
+      "label": "29–31 wk",
+      "text": "≥0.30",
+      "tone": "new",
+      "val": 0.3
+     },
+     {
+      "label": "≥32 wk",
+      "text": "0.21",
+      "tone": "new",
+      "val": 0.21
+     }
+    ],
+    "max": 0.7,
+    "type": "bars",
+    "unit": "starting FiO₂"
+   },
+   "guideline": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025 (7th version; Sweet DG et al., Neonatology 2026;123(4):514–539)",
+   "impact": "Moderate",
+   "links": [
+    {
+     "t": "Neonatology 2026 – 2025 guideline",
+     "u": "https://karger.com/neo/article/123/4/514/945992/European-Consensus-Guidelines-on-the-Management-of"
+    },
+    {
+     "t": "2022 update – full text (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10064400/"
+    }
+   ],
+   "now": "Starting FiO₂ 0.6 under 29 weeks, ≥0.30 at 29–31 weeks, 0.21 from 32 weeks. CPAP ≥6 cm H₂O from birth; PIP 25 cm H₂O if breaths are needed. Surfactant (>28 weeks) when FiO₂ ≥0.30 at MAP ≥6 cm H₂O or as lung ultrasound indicates; selective prophylaxis in the first hour may be considered under 28 weeks. Poractant 200 mg/kg, by LISA where possible.",
+   "old": "2022 update: starting FiO₂ 0.30 for babies under 29 weeks; time-based deferred clamping ≥60 s; rescue surfactant when FiO₂ >0.30 on CPAP ≥6 cm H₂O; LISA preferred; SpO₂ 90–94%.",
+   "org": "European RDS consensus panel",
+   "overview": {
+    "about": "Seventh version of the European Consensus Guidelines on respiratory distress syndrome (Neonatology, published online March 2026; literature to mid-2025), covering prenatal care, delivery-room stabilisation, respiratory support, surfactant and supportive care of preterm infants.",
+    "recs": [
+     "Single course of antenatal steroids from viability to 34 completed weeks, ideally ≥24 h before birth; MgSO₄ before 32 weeks.",
+     "Starting FiO₂ 0.6 (<29 weeks), ≥0.30 (29–31 weeks), 0.21 (≥32 weeks); CPAP ≥6 cm H₂O from birth.",
+     "Surfactant for babies >28 weeks on non-invasive support with FiO₂ ≥0.30 at MAP ≥6 cm H₂O, or as lung ultrasound indicates; selective prophylaxis may be considered under 28 weeks.",
+     "Poractant alfa 200 mg/kg first dose; LISA preferred in spontaneously breathing babies; repeat dose if RDS persists.",
+     "Caffeine citrate 20 mg/kg load then 5–10 mg/kg/day; SpO₂ target 90–94% with alarms at 89% and 95%.",
+     "Volume-targeted ventilation first; a short low-dose dexamethasone course may be considered if still ventilated after 1–2 weeks."
+    ]
+   },
+   "points": [
+    "Defer cord clamping ≥60 s; physiologically based clamping is preferable below 34 weeks; cord milking only at ≥28 weeks if deferral is not feasible.",
+    "Use a T-piece rather than a self-inflating bag; aim for SpO₂ ≥80% within 5 minutes under 32 weeks.",
+    "Lung ultrasound is emphasised to diagnose RDS and guide surfactant.",
+    "Caffeine citrate 20 mg/kg load then 5–10 mg/kg/day; prophylactic in babies under 32 weeks.",
+    "Volume-targeted ventilation first; tolerate pH >7.22; avoid pCO₂ <4.7 kPa (35 mmHg)."
+   ],
+   "rev": 1,
+   "summary": "The 7th European RDS guideline raises the starting oxygen for babies under 29 weeks to FiO₂ 0.6, brings back selective surfactant prophylaxis under 28 weeks, and favours physiologically based cord clamping.",
+   "tip": "In Indian NICUs keep CPAP from birth, LISA with a thin catheter and a 200 mg/kg first poractant dose; set the delivery-room blender to 0.6 for babies under 29 weeks and titrate to SpO₂.",
+   "title": "Preterm RDS: European consensus 2025",
+   "updated": "2026-12-07",
+   "year": 2025
   },
   {
    "id": "neo-rop",
@@ -4149,37 +4659,26 @@
   {
    "id": "neo-rsv",
    "cat": "neo",
-   "rev": 2,
-   "updated": "2026-10-22",
-   "title": "RSV prevention in infants",
-   "org": "IAP-ACVIP / AAP",
-   "year": 2026,
-   "guideline": "IAP-ACVIP 2025 · AAP 2026–27 recommendations",
-   "impact": "Major",
-   "summary": "Long-acting monoclonals have replaced monthly palivizumab. IAP limits nirsevimab to high-risk infants; AAP recommends it for all.",
-   "old": "Monthly palivizumab only for selected high-risk infants.",
-   "now": "IAP: nirsevimab for high-risk infants after discussion with parents; not universal for now. AAP: every infant <8 mo is protected by either the maternal RSV vaccine at 32–36 wk or nirsevimab/clesrovimab. Palivizumab is no longer recommended.",
-   "points": [
-    "IAP indications: <32 wk preterm, BPD risk, and, under 24 months, significant CHD, severe immunocompromise or severe neuromuscular disease.",
-    "Nirsevimab dose: 50 mg if <5 kg, 100 mg if ≥5 kg, IM in the anterolateral thigh. Second season: 200 mg (2 × 100 mg).",
-    "AAP: for high-risk children aged 8–19 months entering their 2nd season, nirsevimab only.",
-    "The maternal RSV vaccine is not yet licensed in India.",
-    "AAP 2026–27: second-season nirsevimab now also for <32 wk preterm, significant CHD, Down syndrome and other chromosomal conditions, severe immunocompromise and selected lung or neuromuscular conditions (8–19 mo)."
-   ],
-   "tip": "In India, discuss nirsevimab before discharge for NICU graduates <32 weeks.",
+   "change": "changed",
+   "fulltext": {
+    "t": "IAP-ACVIP 2025, Indian Pediatrics 2026 – PDF",
+    "u": "https://www.indianpediatrics.net/may2026/311.pdf"
+   },
    "graphic": {
-    "type": "chips",
-    "oldLabel": "Before",
-    "newLabel": "Now",
-    "old": [
-     "Palivizumab monthly × 5"
-    ],
     "new": [
      "Nirsevimab single dose",
      "Clesrovimab (AAP)",
      "Maternal vaccine 32–36 wk (AAP)"
-    ]
+    ],
+    "newLabel": "Now",
+    "old": [
+     "Palivizumab monthly × 5"
+    ],
+    "oldLabel": "Before",
+    "type": "chips"
    },
+   "guideline": "IAP-ACVIP 2025 · AAP 2026–27 recommendations",
+   "impact": "Major",
    "links": [
     {
      "t": "IAP-ACVIP 2025 – Indian Pediatrics",
@@ -4194,7 +4693,9 @@
      "u": "https://www.contemporarypediatrics.com/view/aap-expands-rsv-immunization-recommendations-for-high-risk-children"
     }
    ],
-   "change": "changed",
+   "now": "IAP: nirsevimab for high-risk infants after discussion with parents; not universal for now. AAP: every infant <8 mo is protected by either the maternal RSV vaccine at 32–36 wk or nirsevimab/clesrovimab. Palivizumab is no longer recommended.",
+   "old": "Monthly palivizumab only for selected high-risk infants.",
+   "org": "IAP-ACVIP / AAP",
    "overview": {
     "about": "Prevention of severe RSV disease in infants and young children: IAP-ACVIP 2025 (India) and AAP 2025 / 2026–27 (USA).",
     "recs": [
@@ -4205,7 +4706,20 @@
      "Monoclonal antibodies can be given at the same visit as routine vaccines.",
      "Palivizumab is no longer recommended where long-acting antibodies are available."
     ]
-   }
+   },
+   "points": [
+    "IAP indications: <32 wk preterm, BPD risk, and, under 24 months, significant CHD, severe immunocompromise or severe neuromuscular disease.",
+    "Nirsevimab dose: 50 mg if <5 kg, 100 mg if ≥5 kg, IM in the anterolateral thigh. Second season: 200 mg (2 × 100 mg).",
+    "AAP: for high-risk children aged 8–19 months entering their 2nd season, nirsevimab only.",
+    "The maternal RSV vaccine is not yet licensed in India.",
+    "AAP 2026–27: second-season nirsevimab now also for <32 wk preterm, significant CHD, Down syndrome and other chromosomal conditions, severe immunocompromise and selected lung or neuromuscular conditions (8–19 mo)."
+   ],
+   "rev": 3,
+   "summary": "Long-acting monoclonals have replaced monthly palivizumab. IAP limits nirsevimab to high-risk infants; AAP recommends it for all.",
+   "tip": "In India, discuss nirsevimab before discharge for NICU graduates <32 weeks.",
+   "title": "RSV prevention in infants",
+   "updated": "2026-12-14",
+   "year": 2026
   },
   {
    "id": "neo-seizures",
@@ -4332,50 +4846,42 @@
   {
    "id": "neo-vent",
    "cat": "neo",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "title": "Newborn ventilation & airway",
-   "org": "AHA/AAP",
-   "year": 2025,
-   "guideline": "Neonatal Resuscitation 2025 · NRP 9th ed.",
-   "impact": "Major",
-   "summary": "Effective ventilation stays the top priority. The PPV rate range is wider, and supraglottic airways have a bigger role.",
-   "old": "PPV 40–60 breaths/min. LMA mainly a rescue device.",
-   "now": "PPV 30–60 breaths/min at PIP 20–30 cm H₂O. A supraglottic airway is acceptable as a primary or back-up airway at ≥34 weeks. Video laryngoscopy improves first-pass success.",
-   "points": [
-    "Put on a pulse oximeter early whenever respiratory support or O₂ is given.",
-    "Ventilation-correction steps were updated (MR SOPA logic retained).",
-    "Compressions: lower third of sternum. Rotate compressors every 2–5 min and check HR at the handover.",
-    "New 'chain of care' runs from antenatal preparation to post-resuscitation care and follow-up."
-   ],
-   "tip": "Keep a size-1 supraglottic airway on every resuscitation trolley.",
+   "change": "changed",
+   "fulltext": {
+    "t": "AHA/AAP 2025 Part 5: Neonatal Resuscitation – full text",
+    "u": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation"
+   },
    "graphic": {
-    "type": "ranges",
-    "unit": "/min",
-    "min": 20,
     "max": 70,
+    "min": 20,
     "rows": [
      {
-      "label": "2020",
       "from": 40,
+      "label": "2020",
       "to": 60,
       "tone": "old"
      },
      {
-      "label": "2025",
       "from": 30,
+      "label": "2025",
       "to": 60,
       "tone": "new"
      }
-    ]
+    ],
+    "type": "ranges",
+    "unit": "/min"
    },
+   "guideline": "Neonatal Resuscitation 2025 · NRP 9th ed.",
+   "impact": "Major",
    "links": [
     {
      "t": "AAP – NRP guidelines page",
      "u": "https://www.aap.org/en/pedialink/neonatal-resuscitation-program/neonatal-resuscitation-guidelines/"
     }
    ],
-   "change": "changed",
+   "now": "PPV 30–60 breaths/min at PIP 20–30 cm H₂O. A supraglottic airway is acceptable as a primary or back-up airway at ≥34 weeks. Video laryngoscopy improves first-pass success.",
+   "old": "PPV 40–60 breaths/min. LMA mainly a rescue device.",
+   "org": "AHA/AAP",
    "overview": {
     "about": "Breathing, airway and circulation steps of the 2025 neonatal resuscitation guideline (NRP 9th ed.).",
     "recs": [
@@ -4386,7 +4892,19 @@
      "Epinephrine IV/IO 0.01–0.03 mg/kg (ETT 0.05–0.1 mg/kg while access is obtained) if HR stays <60/min.",
      "Normal saline 10 mL/kg if blood loss or hypovolaemia is suspected."
     ]
-   }
+   },
+   "points": [
+    "Put on a pulse oximeter early whenever respiratory support or O₂ is given.",
+    "Ventilation-correction steps were updated (MR SOPA logic retained).",
+    "Compressions: lower third of sternum. Rotate compressors every 2–5 min and check HR at the handover.",
+    "New 'chain of care' runs from antenatal preparation to post-resuscitation care and follow-up."
+   ],
+   "rev": 2,
+   "summary": "Effective ventilation stays the top priority. The PPV rate range is wider, and supraglottic airways have a bigger role.",
+   "tip": "Keep a size-1 supraglottic airway on every resuscitation trolley.",
+   "title": "Newborn ventilation & airway",
+   "updated": "2026-12-07",
+   "year": 2025
   },
   {
    "id": "neo-vitk",
@@ -4509,37 +5027,30 @@
   {
    "id": "nut-allergen",
    "cat": "nut",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "changed",
-   "title": "Early introduction of allergenic foods",
-   "org": "NIAID / AAP",
-   "year": 2019,
-   "guideline": "NIAID addendum 2017 · AAP clinical report 2019",
-   "impact": "Major",
-   "summary": "Delaying allergenic foods is out; early peanut and egg reduce allergy.",
-   "old": "AAP 2000: delay cow's milk to 1 y, egg to 2 y, peanut/nuts/fish to 3 y in high-risk infants.",
-   "now": "Introduce peanut around 4–6 months (severe eczema or egg allergy: evaluate first). No reason to delay egg, fish or other allergens after complementary feeding starts.",
-   "points": [
-    "Based on the LEAP trial.",
-    "Give smooth peanut paste thinned in food, never whole nuts.",
-    "Hydrolysed formula is not recommended for allergy prevention."
-   ],
-   "tip": "Thinned peanut butter or roasted-peanut powder in khichdi or porridge works well.",
+   "fulltext": {
+    "t": "NIAID addendum 2017, J Allergy Clin Immunol – full text (PMC)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648"
+   },
    "graphic": {
-    "type": "chips",
-    "oldLabel": "2000",
+    "new": [
+     "Peanut ~4–6 mo",
+     "No delay for allergens"
+    ],
     "newLabel": "Now",
     "old": [
      "Delay egg to 2 y",
      "Delay peanut to 3 y"
     ],
-    "new": [
-     "Peanut ~4–6 mo",
-     "No delay for allergens"
-    ]
+    "oldLabel": "2000",
+    "type": "chips"
    },
+   "guideline": "NIAID addendum 2017 · AAP clinical report 2019",
+   "impact": "Major",
    "links": [],
+   "now": "Introduce peanut around 4–6 months (severe eczema or egg allergy: evaluate first). No reason to delay egg, fish or other allergens after complementary feeding starts.",
+   "old": "AAP 2000: delay cow's milk to 1 y, egg to 2 y, peanut/nuts/fish to 3 y in high-risk infants.",
+   "org": "NIAID / AAP",
    "overview": {
     "about": "NIAID 2017 addendum on peanut allergy prevention and AAP 2019 clinical report on early nutrition and allergic disease.",
     "recs": [
@@ -4550,70 +5061,87 @@
      "Exclusive breastfeeding for 3–4 months reduces eczema in the first 2 years.",
      "No hydrolysed formula or maternal diet restriction for allergy prevention."
     ]
-   }
+   },
+   "points": [
+    "Based on the LEAP trial.",
+    "Give smooth peanut paste thinned in food, never whole nuts.",
+    "Hydrolysed formula is not recommended for allergy prevention."
+   ],
+   "rev": 2,
+   "summary": "Delaying allergenic foods is out; early peanut and egg reduce allergy.",
+   "tip": "Thinned peanut butter or roasted-peanut powder in khichdi or porridge works well.",
+   "title": "Early introduction of allergenic foods",
+   "updated": "2026-12-07",
+   "year": 2019
   },
   {
    "id": "nut-amb",
    "cat": "nut",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "change": "unchanged",
-   "since": 2018,
-   "title": "Anemia Mukt Bharat prophylaxis",
-   "org": "MoHFW India",
-   "year": 2018,
-   "guideline": "Anemia Mukt Bharat (6×6×6 strategy) 2018",
-   "impact": "Stable",
-   "summary": "Age-wise prophylactic iron-folic acid and biannual deworming under the national programme.",
-   "old": "Unchanged since 2018.",
-   "now": "6–59 mo: IFA syrup 1 mL (20 mg iron + 100 µg folic acid) twice weekly. 5–9 y: 1 pink tablet (45 mg + 400 µg) weekly. 10–19 y: 1 blue tablet (60 mg + 500 µg) weekly.",
-   "points": [
-    "Biannual albendazole: 200 mg for 1–2 y, 400 mg from 2 y.",
-    "Test-and-treat anaemia with digital haemoglobinometers."
-   ],
-   "tip": "Prescribe the free programme IFA syrup; it uses the auto-dispenser bottle.",
+   "change": "changed",
+   "fulltext": {
+    "t": "MoHFW AMB Abhiyaan Operational Guidelines 2026 – PDF",
+    "u": "https://www.nhm.gov.in/New-Update-2025-26/Nutrition/AMB-guidelines/AMB-Abhiyaan-Guidelines.pdf"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "mg iron",
-    "max": 65,
     "items": [
      {
       "label": "6–59 mo (2×/wk)",
-      "val": 20,
+      "text": "20 mg",
       "tone": "same",
-      "text": "20 mg"
+      "val": 20
      },
      {
       "label": "5–9 y (weekly)",
-      "val": 45,
+      "text": "45 mg",
       "tone": "same",
-      "text": "45 mg"
+      "val": 45
      },
      {
       "label": "10–19 y (weekly)",
-      "val": 60,
+      "text": "60 mg",
       "tone": "same",
-      "text": "60 mg"
+      "val": 60
      }
-    ]
+    ],
+    "max": 65,
+    "type": "bars",
+    "unit": "mg iron (prophylaxis)"
    },
+   "guideline": "Anemia Mukt Bharat Abhiyaan Operational Guidelines (MoHFW, June 2026; replaces Anemia Mukt Bharat 2018)",
+   "impact": "Moderate",
    "links": [
     {
-     "t": "Anemia Mukt Bharat (Vikaspedia)",
-     "u": "https://en.vikaspedia.in/health/health-campaigns/anemia-mukt-bharat"
+     "t": "PIB release (29 Jun 2026)",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279050"
     }
    ],
+   "now": "Prophylaxis unchanged: 6–59 mo IFA syrup 1 mL (20 mg iron + 100 µg folic acid) twice weekly; 5–9 y pink tablet (45 mg + 400 µg) weekly; 10–19 y blue tablet (60 mg + 500 µg) weekly. Treating anaemia: 3 mg/kg/day elemental iron for 3 months at 6–59 mo; 1 pink (5–9 y) or 1 blue (10–19 y) tablet daily for 3 months.",
+   "old": "Anemia Mukt Bharat 2018 (6×6×6 strategy, T3 Test-Treat-Talk): same age-wise prophylactic IFA doses and biannual deworming; older WHO Hb cut-offs.",
+   "org": "MoHFW India",
    "overview": {
-    "about": "Anemia Mukt Bharat (2018), India's national programme to reduce anaemia using the 6×6×6 strategy.",
+    "about": "MoHFW (India) Anemia Mukt Bharat Abhiyaan Operational Guidelines, released 29 June 2026, revising the 2018 national anaemia programme for children, adolescents and women in public-health services.",
     "recs": [
-     "6 target groups, 6 interventions, 6 institutional mechanisms.",
-     "Prophylactic IFA: 6–59 months 1 mL syrup twice weekly; 5–9 years pink tablet weekly; 10–19 years blue tablet weekly.",
-     "Biannual deworming with albendazole (National Deworming Day, February and August).",
-     "Behaviour change for iron-rich diets and delayed cord clamping.",
-     "Test and treat anaemia with digital haemoglobinometers.",
-     "Use fortified foods in government programmes and address non-nutritional causes (malaria, haemoglobinopathies)."
+     "Prophylactic IFA: 6–59 mo 1 mL syrup twice weekly; 5–9 y pink tablet weekly; 10–19 y blue tablet weekly.",
+     "Biannual albendazole: 200 mg at 1–2 y, 400 mg at 2–19 y on National Deworming Days.",
+     "Test with digital haemoglobinometers and grade anaemia by WHO 2024 cut-offs.",
+     "Treat anaemia: 3 mg/kg/day elemental iron for 3 months at 6–59 mo; one IFA tablet daily for 3 months at 5–19 y.",
+     "Low-birth-weight infants 0–6 months are a new target group.",
+     "T4 (Test, Treat, Talk, Track) with a unified digital portal for follow-up."
     ]
-   }
+   },
+   "points": [
+    "New 7th beneficiary group: low-birth-weight babies 0–6 months (IFA drops as advised by the paediatrician/FBNC guidelines).",
+    "New 7th intervention 'Eating Right'; 7th institutional mechanism is strengthened monitoring and evaluation.",
+    "T4 adds 'Track' for referral and follow-up; children's Hb data flow through the RBSK and U-WIN portals.",
+    "Anaemia graded by WHO 2024 cut-offs: 6–23 mo <10.5, 24–59 mo <11.0, 5–11 y <11.5 g/dL.",
+    "Deworming unchanged: albendazole 200 mg at 1–2 y and 400 mg at 2–19 y every 6 months (February and August)."
+   ],
+   "rev": 2,
+   "summary": "The 2026 Abhiyaan keeps the same prophylactic IFA doses but expands 6×6×6 to 7×7×7 (adding low-birth-weight babies 0–6 months), moves from Test-Treat-Talk to Test-Treat-Talk-Track, and adopts WHO 2024 Hb cut-offs.",
+   "tip": "For an anaemic child aged 6–59 months, the programme syrup by weight band is 1 mL daily (6–10.9 kg), 1.5 mL (11–14.9 kg) or 2 mL (15–19.9 kg) for 3 months; recheck Hb before stopping.",
+   "title": "Anemia Mukt Bharat Abhiyaan: IFA prophylaxis & treatment",
+   "updated": "2026-12-14",
+   "year": 2026
   },
   {
    "id": "nut-autism",
@@ -4870,55 +5398,61 @@
   {
    "id": "nut-constipation",
    "cat": "nut",
-   "rev": 1,
-   "updated": "2026-10-22",
-   "change": "unchanged",
-   "since": 2014,
-   "title": "Functional constipation",
-   "org": "ESPGHAN / NASPGHAN",
-   "year": 2014,
-   "guideline": "ESPGHAN/NASPGHAN evidence-based recommendations 2014",
-   "impact": "Stable",
-   "summary": "PEG is first line for disimpaction and maintenance.",
-   "old": "Unchanged since 2014.",
-   "now": "Disimpaction: PEG 1–1.5 g/kg/day for 3–6 days. Maintenance: PEG 0.4–0.8 g/kg/day for at least 2 months, and 1 month symptom-free before tapering. Lactulose if PEG unavailable.",
-   "points": [
-    "Diagnose with Rome criteria; no routine abdominal X-ray.",
-    "Add toilet training and behavioural measures.",
-    "Extra fibre or fluids beyond normal intake not proven."
-   ],
-   "tip": "Stopping too early is the commonest cause of relapse.",
+   "change": "changed",
+   "fulltext": {
+    "t": "JPGN 2026 – full text (PMC)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13446596/"
+   },
    "graphic": {
-    "type": "bars",
-    "unit": "g/kg/day",
-    "max": 1.6,
-    "items": [
-     {
-      "label": "Disimpaction",
-      "val": 1.5,
-      "tone": "same",
-      "text": "1–1.5"
-     },
-     {
-      "label": "Maintenance",
-      "val": 0.6,
-      "tone": "same",
-      "text": "0.4–0.8"
-     }
+    "new": [
+     "PEG (strong)",
+     "Mg hydroxide / linaclotide (conditional)",
+     "No prucalopride, lubiprostone, domperidone"
+    ],
+    "newLabel": "2026",
+    "old": [
+     "PEG first line",
+     "Lactulose if no PEG",
+     "No extra fibre/fluids"
+    ],
+    "oldLabel": "2014",
+    "type": "chips"
+   },
+   "guideline": "ESPGHAN/NASPGHAN guidelines for treatment of functional constipation in children aged 0–18 years (Gordon M et al., J Pediatr Gastroenterol Nutr 2026;83(2):335–366; replaces 2014)",
+   "impact": "Moderate",
+   "links": [
+    {
+     "t": "Wiley – JPGN 2026 article",
+     "u": "https://onlinelibrary.wiley.com/doi/full/10.1002/jpn3.70447"
+    }
+   ],
+   "now": "PEG with or without electrolytes is recommended for maintenance (strong). Disimpaction with high-dose PEG (guideline reference dose 1–1.5 g/kg/day for up to 6 days) or enemas. Magnesium hydroxide and linaclotide are conditional options; lactulose, senna, bisacodyl and sodium picosulfate keep a role. Prucalopride, lubiprostone, domperidone and routine add-on enemas are not suggested.",
+   "old": "ESPGHAN/NASPGHAN 2014: PEG first line for disimpaction (1–1.5 g/kg/day for 3–6 days) and maintenance (0.4–0.8 g/kg/day for at least 2 months); lactulose if PEG unavailable; extra fibre or fluids beyond normal intake not recommended.",
+   "org": "ESPGHAN / NASPGHAN",
+   "overview": {
+    "about": "Joint ESPGHAN/NASPGHAN evidence-based (GRADE) guideline, published May 2026 in JPGN, on treating functional constipation in children aged 0–18 years; it updates the 2014 recommendations with 11 GRADE recommendations and 19 good-practice statements.",
+    "recs": [
+     "Disimpaction is vital for long-term success: high-dose PEG or enemas.",
+     "Maintenance: PEG with or without electrolytes is recommended (strong, moderate certainty).",
+     "Magnesium (hydr)oxide and linaclotide are suggested options (conditional).",
+     "Prucalopride, lubiprostone and domperidone are not suggested; enemas are not suggested as a routine add-on.",
+     "Healthy balanced diet with age-appropriate water and fibre, normal physical activity, and toilet training with explanation and demystification.",
+     "Selected options: a specific probiotic mixture or synbiotic, pelvic-floor physiotherapy, abdominal TES or PTNS with pelvic floor exercises."
     ]
    },
-   "links": [],
-   "overview": {
-    "about": "ESPGHAN/NASPGHAN 2014 evidence-based recommendations on functional constipation in infants and children.",
-    "recs": [
-     "Diagnose with the Rome criteria; look for red flags (e.g. delayed passage of meconium >48 h).",
-     "No routine abdominal X-ray or blood tests.",
-     "Disimpaction: oral PEG 1–1.5 g/kg/day for 3–6 days (enemas if PEG unavailable).",
-     "Maintenance: PEG 0.4–0.8 g/kg/day for at least 2 months; lactulose if PEG unavailable.",
-     "Toilet sitting after meals and a reward system.",
-     "Taper only after 1 month without symptoms."
-    ]
-   }
+   "points": [
+    "Lactulose, bisacodyl, senna and sodium picosulfate have a therapeutic role (good-practice statements).",
+    "Liquid paraffin has a role but is not for routine use because of side effects.",
+    "2–4 week cow's-milk-free diet only as an adjunct when cow's milk allergy is suspected.",
+    "Behavioural therapy only alongside other treatment; biofeedback alone is not recommended.",
+    "Rectal treatments (enemas, suppositories) need a shared decision with the family because of their psychosocial impact."
+   ],
+   "rev": 2,
+   "summary": "The first GRADE-based update since 2014 keeps PEG as the strongly recommended laxative, adds conditional options (magnesium hydroxide, linaclotide, a specific probiotic or synbiotic, pelvic-floor therapy) and advises against prucalopride, lubiprostone, domperidone and routine add-on enemas.",
+   "tip": "Clear the impaction first with high-dose PEG, then keep the child on daily PEG with after-meal toilet sitting; where PEG is unaffordable, lactulose still has a role.",
+   "title": "Functional constipation",
+   "updated": "2026-12-14",
+   "year": 2026
   },
   {
    "id": "nut-cpp",
@@ -4993,26 +5527,12 @@
   {
    "id": "nut-dev",
    "cat": "nut",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "changed",
-   "title": "Developmental milestones & screening",
-   "org": "CDC / AAP",
-   "year": 2022,
-   "guideline": "CDC–AAP milestone checklists 2022 · AAP developmental surveillance 2020",
-   "impact": "Moderate",
-   "summary": "Milestones now reflect what 75% of children achieve, so a missed milestone is a stronger flag.",
-   "old": "Checklists used the 50th percentile, so many 'misses' were normal variation.",
-   "now": "Milestones at the 75th percentile, with new 15- and 30-month checklists. Standardised developmental screening at 9, 18 and 30 months; autism screening at 18 and 24 months.",
-   "points": [
-    "'Crawling' removed as a milestone.",
-    "Act early on any missed milestone; don't wait and watch.",
-    "Surveillance at every well visit."
-   ],
-   "tip": "Use the Trivandrum or LEST tools or ASQ-3 for Indian screening.",
+   "fulltext": {
+    "t": "Pediatrics 2022 milestones – full text (PMC)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9680195"
+   },
    "graphic": {
-    "type": "timeline",
-    "unit": "months",
     "max": 30,
     "rows": [
      {
@@ -5032,9 +5552,16 @@
       ],
       "tone": "new"
      }
-    ]
+    ],
+    "type": "timeline",
+    "unit": "months"
    },
+   "guideline": "CDC–AAP milestone checklists 2022 · AAP developmental surveillance 2020",
+   "impact": "Moderate",
    "links": [],
+   "now": "Milestones at the 75th percentile, with new 15- and 30-month checklists. Standardised developmental screening at 9, 18 and 30 months; autism screening at 18 and 24 months.",
+   "old": "Checklists used the 50th percentile, so many 'misses' were normal variation.",
+   "org": "CDC / AAP",
    "overview": {
     "about": "AAP 2020 clinical report on developmental surveillance and screening, and the CDC–AAP 2022 milestone checklists.",
     "recs": [
@@ -5044,7 +5571,18 @@
      "Milestones now set at what 75% of children achieve; act on any missed milestone.",
      "Refer to early intervention without waiting for a diagnosis (DEIC under RBSK in India)."
     ]
-   }
+   },
+   "points": [
+    "'Crawling' removed as a milestone.",
+    "Act early on any missed milestone; don't wait and watch.",
+    "Surveillance at every well visit."
+   ],
+   "rev": 2,
+   "summary": "Milestones now reflect what 75% of children achieve, so a missed milestone is a stronger flag.",
+   "tip": "Use the Trivandrum or LEST tools or ASQ-3 for Indian screening.",
+   "title": "Developmental milestones & screening",
+   "updated": "2026-12-07",
+   "year": 2022
   },
   {
    "id": "nut-faltering",
@@ -5115,38 +5653,31 @@
   {
    "id": "nut-gerd",
    "cat": "nut",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "changed",
-   "title": "Infant reflux (GER/GERD)",
-   "org": "NASPGHAN / ESPGHAN",
-   "year": 2018,
-   "guideline": "NASPGHAN/ESPGHAN GER guideline 2018 (replaces 2009)",
-   "impact": "Moderate",
-   "summary": "Acid suppression is not for crying or visible spitting in otherwise well infants.",
-   "old": "2009: PPI/H2RA trials were often used for irritability.",
-   "now": "No PPI/H2RA for crying, distress or visible regurgitation in healthy infants. Try a 2–4 week trial of extensively hydrolysed formula (or maternal dairy elimination) if symptoms persist. PPI 4–8 weeks only for erosive oesophagitis.",
-   "points": [
-    "Avoid overfeeding; thickened feeds help regurgitation.",
-    "Prone/lateral positioning not recommended for sleep.",
-    "Red flags: bilious vomiting, poor weight gain, GI bleed, onset after 6 months."
-   ],
-   "tip": "Most 'reflux' resolves by 12–18 months; reassurance is the main treatment.",
+   "fulltext": {
+    "t": "JPGN 2018 NASPGHAN/ESPGHAN – full text (PMC)",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5958910"
+   },
    "graphic": {
-    "type": "chips",
-    "oldLabel": "Avoid",
+    "new": [
+     "Reassurance",
+     "Thickened feeds",
+     "2–4 wk eHF trial"
+    ],
     "newLabel": "Use",
     "old": [
      "PPI for crying",
      "Positional therapy for sleep"
     ],
-    "new": [
-     "Reassurance",
-     "Thickened feeds",
-     "2–4 wk eHF trial"
-    ]
+    "oldLabel": "Avoid",
+    "type": "chips"
    },
+   "guideline": "NASPGHAN/ESPGHAN GER guideline 2018 (replaces 2009)",
+   "impact": "Moderate",
    "links": [],
+   "now": "No PPI/H2RA for crying, distress or visible regurgitation in healthy infants. Try a 2–4 week trial of extensively hydrolysed formula (or maternal dairy elimination) if symptoms persist. PPI 4–8 weeks only for erosive oesophagitis.",
+   "old": "2009: PPI/H2RA trials were often used for irritability.",
+   "org": "NASPGHAN / ESPGHAN",
    "overview": {
     "about": "NASPGHAN/ESPGHAN 2018 guideline on gastro-oesophageal reflux in infants and children.",
     "recs": [
@@ -5157,31 +5688,28 @@
      "PPI for 4–8 weeks for erosive oesophagitis; no routine prokinetics (domperidone, metoclopramide).",
      "No prone or side sleeping for reflux."
     ]
-   }
+   },
+   "points": [
+    "Avoid overfeeding; thickened feeds help regurgitation.",
+    "Prone/lateral positioning not recommended for sleep.",
+    "Red flags: bilious vomiting, poor weight gain, GI bleed, onset after 6 months."
+   ],
+   "rev": 2,
+   "summary": "Acid suppression is not for crying or visible spitting in otherwise well infants.",
+   "tip": "Most 'reflux' resolves by 12–18 months; reassurance is the main treatment.",
+   "title": "Infant reflux (GER/GERD)",
+   "updated": "2026-12-07",
+   "year": 2018
   },
   {
    "id": "nut-growth",
    "cat": "nut",
-   "rev": 1,
-   "updated": "2026-10-22",
    "change": "unchanged",
-   "since": 2015,
-   "title": "Growth charts for Indian children",
-   "org": "WHO / IAP",
-   "year": 2015,
-   "guideline": "WHO Child Growth Standards 2006 · WHO reference 2007 · IAP charts 2015",
-   "impact": "Stable",
-   "summary": "WHO standards under 5 years, IAP 2015 charts from 5 to 18 years.",
-   "old": "Unchanged since 2015 (WHO 0–5 y since 2006).",
-   "now": "0–5 y: WHO 2006 standards. 5–18 y: IAP 2015 height, weight and BMI charts. BMI: overweight at adult-equivalent 23, obesity at adult-equivalent 27.",
-   "points": [
-    "Plot every visit; the trend matters more than one point.",
-    "Use mid-parental height to interpret short stature."
-   ],
-   "tip": "IAP BMI cut-offs are lower than international ones because of higher cardiometabolic risk.",
+   "fulltext": {
+    "t": "WHO Child Growth Standards 2006 – publication page (free PDF)",
+    "u": "https://www.who.int/publications/i/item/924154693X"
+   },
    "graphic": {
-    "type": "timeline",
-    "unit": "years",
     "max": 18,
     "rows": [
      {
@@ -5200,9 +5728,16 @@
       ],
       "tone": "new"
      }
-    ]
+    ],
+    "type": "timeline",
+    "unit": "years"
    },
+   "guideline": "WHO Child Growth Standards 2006 · WHO reference 2007 · IAP charts 2015",
+   "impact": "Stable",
    "links": [],
+   "now": "0–5 y: WHO 2006 standards. 5–18 y: IAP 2015 height, weight and BMI charts. BMI: overweight at adult-equivalent 23, obesity at adult-equivalent 27.",
+   "old": "Unchanged since 2015 (WHO 0–5 y since 2006).",
+   "org": "WHO / IAP",
    "overview": {
     "about": "WHO Child Growth Standards 2006 (0–5 y), WHO Growth Reference 2007 (5–19 y) and IAP 2015 growth charts for Indian children (5–18 y).",
     "recs": [
@@ -5213,7 +5748,18 @@
      "IAP BMI: overweight ≥ adult-equivalent 23, obesity ≥ adult-equivalent 27.",
      "Assess growth velocity and mid-parental height for short stature."
     ]
-   }
+   },
+   "points": [
+    "Plot every visit; the trend matters more than one point.",
+    "Use mid-parental height to interpret short stature."
+   ],
+   "rev": 2,
+   "since": 2015,
+   "summary": "WHO standards under 5 years, IAP 2015 charts from 5 to 18 years.",
+   "tip": "IAP BMI cut-offs are lower than international ones because of higher cardiometabolic risk.",
+   "title": "Growth charts for Indian children",
+   "updated": "2026-12-07",
+   "year": 2015
   },
   {
    "id": "nut-hb",
@@ -5529,24 +6075,46 @@
    "id": "nut-obesity-who",
    "cat": "nut",
    "change": "changed",
-   "rev": 1,
-   "updated": "2026-10-26",
-   "year": 2026,
-   "impact": "Major",
-   "org": "WHO",
-   "title": "Child & adolescent obesity: WHO 2026",
+   "fulltext": {
+    "t": "WHO 2026 (children) – publication page (free PDF)",
+    "u": "https://www.who.int/publications/i/item/9789240123397"
+   },
+   "graphic": {
+    "steps": [
+     {
+      "d": "Structured diet, activity and behaviour change",
+      "t": "All ages"
+     },
+     {
+      "d": "No drugs, surgery or devices",
+      "t": "0–9 years"
+     },
+     {
+      "d": "Medicines only if a supervised lifestyle programme fails",
+      "t": "10–19 years"
+     },
+     {
+      "d": "Surgery under strict conditions",
+      "t": "Severe, 10–19"
+     }
+    ],
+    "type": "flow"
+   },
    "guideline": "WHO guidelines on the integrated management of obesity in children and adolescents (October 2026, first global guideline)",
-   "summary": "WHO's first global guideline on treating child and adolescent obesity: structured lifestyle care for everyone, no drugs or surgery under 10 years.",
-   "old": "There was no WHO guideline on clinical management. Earlier WHO guidance focused on prevention and population policy.",
-   "now": "Structured diet, physical-activity and behaviour-change treatment for all (strong). Ages 0–9: no medicines, bariatric surgery or weight-loss devices. Ages 10–19: approved medicines only if a supervised multimodal lifestyle programme has not worked; surgery only under strict conditions for severe obesity.",
-   "points": [
-    "Lifestyle treatment can be individual or within a multimodal programme (strong recommendation).",
-    "Digital tools (e.g. active video games, activity trackers, apps) are conditionally recommended, with parent or caregiver supervision.",
-    "No anti-obesity medicines, surgery or devices under 10 years.",
-    "Address mental health (anxiety, depression, stigma, bullying) early and together with obesity, with the family involved.",
-    "Goal is better health, function and well-being, not weight loss alone, with long-term follow-up."
+   "impact": "Major",
+   "links": [
+    {
+     "t": "PAHO/WHO news release (8 Oct 2026)",
+     "u": "https://www.paho.org/en/news/8-10-2026-who-issues-first-global-guidelines-child-and-adolescent-obesity"
+    },
+    {
+     "t": "CTV/AFP: no drugs or surgery under 10",
+     "u": "https://www.ctvnews.ca/health/article/who-says-no-obesity-drugs-surgery-for-under-10s/"
+    }
    ],
-   "tip": "In India, start with family-based diet, activity and screen-time changes; consider medicines only for adolescents after a supervised lifestyle programme has failed.",
+   "now": "Structured diet, physical-activity and behaviour-change treatment for all (strong). Ages 0–9: no medicines, bariatric surgery or weight-loss devices. Ages 10–19: approved medicines only if a supervised multimodal lifestyle programme has not worked; surgery only under strict conditions for severe obesity.",
+   "old": "There was no WHO guideline on clinical management. Earlier WHO guidance focused on prevention and population policy.",
+   "org": "WHO",
    "overview": {
     "about": "WHO's first global guideline on managing obesity in children and adolescents (0–19 years), released 7–8 October 2026, for clinicians and health systems worldwide.",
     "recs": [
@@ -5558,37 +6126,19 @@
      "Care should be person-centred and age-appropriate, address mental health, and include long-term follow-up."
     ]
    },
-   "graphic": {
-    "type": "flow",
-    "steps": [
-     {
-      "t": "All ages",
-      "d": "Structured diet, activity and behaviour change"
-     },
-     {
-      "t": "0–9 years",
-      "d": "No drugs, surgery or devices"
-     },
-     {
-      "t": "10–19 years",
-      "d": "Medicines only if a supervised lifestyle programme fails"
-     },
-     {
-      "t": "Severe, 10–19",
-      "d": "Surgery under strict conditions"
-     }
-    ]
-   },
-   "links": [
-    {
-     "t": "PAHO/WHO news release (8 Oct 2026)",
-     "u": "https://www.paho.org/en/news/8-10-2026-who-issues-first-global-guidelines-child-and-adolescent-obesity"
-    },
-    {
-     "t": "CTV/AFP: no drugs or surgery under 10",
-     "u": "https://www.ctvnews.ca/health/article/who-says-no-obesity-drugs-surgery-for-under-10s/"
-    }
-   ]
+   "points": [
+    "Lifestyle treatment can be individual or within a multimodal programme (strong recommendation).",
+    "Digital tools (e.g. active video games, activity trackers, apps) are conditionally recommended, with parent or caregiver supervision.",
+    "No anti-obesity medicines, surgery or devices under 10 years.",
+    "Address mental health (anxiety, depression, stigma, bullying) early and together with obesity, with the family involved.",
+    "Goal is better health, function and well-being, not weight loss alone, with long-term follow-up."
+   ],
+   "rev": 2,
+   "summary": "WHO's first global guideline on treating child and adolescent obesity: structured lifestyle care for everyone, no drugs or surgery under 10 years.",
+   "tip": "In India, start with family-based diet, activity and screen-time changes; consider medicines only for adolescents after a supervised lifestyle programme has failed.",
+   "title": "Child & adolescent obesity: WHO 2026",
+   "updated": "2026-12-07",
+   "year": 2026
   },
   {
    "id": "nut-rickets",
